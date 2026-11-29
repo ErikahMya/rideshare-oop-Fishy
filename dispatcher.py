@@ -1,4 +1,4 @@
-rom base_ride import Ride
+from base_ride import Ride
 
 
 class RideDispatcher:

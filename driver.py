@@ -5,16 +5,18 @@ class DriverAccount:
         self.__rating = rating
         self.__total_trips = total_trips
 
-
     def add_rating(self, new_rating):
         if new_rating < 1 or new_rating > 5:
-            print("Invalid rating. Please provide a rating between 1 and 5.")
-            return
+            raise ValueError("Rating must be between 1 and 5.")
 
         self.__rating = (
             float(self.__rating) * self.__total_trips + new_rating
         ) / (self.__total_trips + 1)
+
         self.__total_trips += 1
 
-    def get_rating(self):
-        print(f"Trips made: {self.__total_trips}, Rating: {self.__rating}")
+    def get_rating_info(self):
+        return (
+            f"Trips made: {self.__total_trips}, "
+            f"Rating: {self.__rating:.2f}"
+        )

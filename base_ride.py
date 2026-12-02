@@ -1,10 +1,11 @@
 from abc import ABC, abstractmethod
 
-class ride(ABC):
-    @abstractmethod
-    def __init__(self, distance_km, is_completed):
+
+class Ride(ABC):
+
+    def __init__(self, distance_km):
         self.distance_km = distance_km
-        self.is_completed = is_completed
+        self.is_completed = False
 
     @abstractmethod
     def calculate_fare(self):

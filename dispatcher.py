@@ -6,9 +6,9 @@ class RideDispatcher:
         total_revenue = 0
 
         for ride in ride_list:
-            assert isinstance(ride, Ride), "ridelist must contain Ride instances"
+            assert isinstance(ride, Ride), "ride_list must contain Ride_instances"
             ride.start_ride()
             total_revenue += ride.calculate_fare()
             ride.complete_ride()
 
-        print(f"Total Revenue: Php {total_revenue:.2f}")
+        print(f"Total Revenue: Php{total_revenue:.2f}")
